@@ -1,0 +1,275 @@
+﻿======================================================================
+3Dmodel.ipynb
+======================================================================
+Итоговые ячейки: [30]
+Вошло ячеек: 1 из 33 | строк: 1484 | синтаксис: ошибок нет
+Нужные ячейки: [30]
+Строки по ячейкам: 30:1482
+Пропущено: 32
+   [  0] # %pip install -q -U transformers accelerate open3d plotly pillow
+   [  1] 
+   [  2] # %pip install --no-cache-dir --force-reinstall --no-deps Pillow
+   [  3] import sys
+   [  4] print("Импорт библиотек...", flush=True)
+   [  5] # %pip -q install trimesh plotly pandas rtree embreex
+   [  6] print("Импорт библиотек...", flush=True)
+   [  7] from copy import deepcopy
+   [  8] # %pip -q install "scipy>=1.11"
+   [  9] from copy import deepcopy
+   [ 10] CFG["confirm_meters_axis_aligned_and_two_layers"] = True
+   [ 11] CFG["confirm_meters_axis_aligned_and_two_layers"] = True
+   [ 12] """
+   [ 13] from pathlib import Path
+   [ 14] from pathlib import Path
+   [ 15] from pathlib import Path
+   [ 16] from pathlib import Path
+   [ 17] from pathlib import Path
+   [ 18] from pathlib import Path
+   [ 19] from pathlib import Path
+   [ 20] WIRE_VIEW["visible_clouds"] = ["L1"]
+   [ 21] import plotly.graph_objects as go
+   [ 22] import re
+   [ 23] from pathlib import Path
+   [ 24] import numpy as np
+   [ 25] from pathlib import Path
+   [ 26] from pathlib import Path
+   [ 27] from pathlib import Path
+   [ 28] from pathlib import Path
+   [ 29] from pathlib import Path
+   [ 31] # %pip -q install scikit-learn scipy plotly pandas trimesh
+   [ 32] 
+
+======================================================================
+3D_Model_neuro.ipynb
+======================================================================
+Итоговые ячейки: [42]
+Вошло ячеек: 9 из 63 | строк: 5052 | синтаксис: ошибок нет
+Нужные ячейки: [3, 7, 10, 18, 24, 27, 39, 41, 42]
+Строки по ячейкам: 3:546, 7:774, 10:496, 18:620, 24:593, 27:440, 39:452, 41:408, 42:697
+Исключены вручную: [29]
+   добавлена ячейка 27: пишет checkpoint.pt, читает ячейка 39
+   добавлена ячейка 10: пишет blocks_index.npz, читает ячейка 18
+   добавлена ячейка 3: пишет combined_raw.npz, читает ячейка 7
+Пропущено: 54
+   [  1] from pathlib import Path
+   [  5] from pathlib import Path
+   [  8] from IPython.display import display, HTML
+   [  9] from pathlib import Path
+   [ 11] import sys
+   [ 12] import sys
+   [ 13] import os
+   [ 14] from pathlib import Path
+   [ 15] from pathlib import Path
+   [ 16] from pathlib import Path
+   [ 17] from pathlib import Path
+   [ 19] from pathlib import Path
+   [ 20] from pathlib import Path
+   [ 21] from pathlib import Path
+   [ 22] from pathlib import Path
+   [ 23] from pathlib import Path
+   [ 25] from pathlib import Path
+   [ 26] from pathlib import Path
+   [ 28] from pathlib import Path
+   [ 29] from pathlib import Path
+   [ 30] from pathlib import Path
+   [ 31] from pathlib import Path
+   [ 32] from pathlib import Path
+   [ 33] from pathlib import Path
+   [ 34] from pathlib import Path
+   [ 35] from pathlib import Path
+   [ 36] from pathlib import Path
+   [ 37] from pathlib import Path
+   [ 38] from pathlib import Path
+   [ 40] from pathlib import Path
+   [ 43] from pathlib import Path
+   [ 44] from pathlib import Path
+   [ 45] from pathlib import Path
+   [ 46] from pathlib import Path
+   [ 47] from pathlib import Path
+   [ 48] from pathlib import Path
+   [ 49] from pathlib import Path
+   [ 50] # %pip -q install trimesh scipy pandas
+   [ 51] from pathlib import Path
+   [ 52] from pathlib import Path
+   [ 53] import numpy as np
+   [ 54] import numpy as np
+   [ 55] from pathlib import Path
+   [ 56] from pathlib import Path
+   [ 57] from pathlib import Path
+   [ 58] from pathlib import Path
+   [ 59] # %pip install -q trimesh
+   [ 60] # При необходимости раскомментируй:
+   [ 61] from pathlib import Path
+   [ 62] from pathlib import Path
+   [ 63] from pathlib import Path
+   [ 64] from pathlib import Path
+   [ 66] # %pip -q install trimesh
+   [ 67] from pathlib import Path
+
+======================================================================
+3D_New_Sintetic.ipynb
+======================================================================
+Итоговые ячейки: [19, 29, 31]
+Вошло ячеек: 15 из 16 | строк: 3331 | синтаксис: ошибок нет
+Нужные ячейки: [2, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31]
+Строки по ячейкам: 2:245, 5:163, 7:188, 9:229, 11:269, 13:312, 15:219, 17:166, 19:250, 21:187, 23:275, 25:251, 27:135, 29:230, 31:168
+   добавлена ячейка 11: пишет ground_truth_object_table.csv, читает ячейка 13
+Пропущено: 1
+   [  3] from google.colab import sheets
+Папки прогонов в коде: 20261107_103340
+
+======================================================================
+3D_Real.ipynb
+======================================================================
+Итоговые ячейки: [7, 9, 19, 25, 28, 36]
+Вошло ячеек: 17 из 19 | строк: 4340 | синтаксис: ошибок нет
+Нужные ячейки: [1, 3, 5, 7, 9, 11, 13, 17, 19, 21, 23, 25, 28, 30, 32, 34, 36]
+Строки по ячейкам: 1:236, 3:183, 5:147, 7:315, 9:218, 11:472, 13:125, 17:190, 19:407, 21:178, 23:208, 25:274, 28:452, 30:178, 32:248, 34:197, 36:262
+   добавлена ячейка 11: пишет config.json, читает ячейка 13
+Пропущено: 2
+   [ 15] class_records = []
+   [ 26] from google.colab import sheets
+Папки прогонов в коде: 20261107_082242
+
+======================================================================
+Container_saved_predictions_diagnostics.ipynb
+======================================================================
+Итоговые ячейки: [8, 10, 20, 24]
+Вошло ячеек: 8 из 46 | строк: 2681 | синтаксис: ошибок нет
+Нужные ячейки: [3, 6, 8, 10, 16, 18, 20, 24]
+Строки по ячейкам: 3:1196, 6:193, 8:192, 10:163, 16:211, 18:291, 20:239, 24:173
+Исключены вручную: [2]
+   добавлена ячейка 3: пишет finetuning_summary.json, читает ячейка 6
+Пропущено: 38
+   [  1] # %pip -q install numpy pandas matplotlib scipy plotly
+   [  2] from pathlib import Path
+   [  4] from google.colab import sheets
+   [ 11] import numpy as np
+   [ 12] REASONS_RU = {
+   [ 13] import pandas as pd
+   [ 14] from google.colab import sheets
+   [ 21] from google.colab import sheets
+   [ 23] from pathlib import Path
+   [ 26] # %pip -q install numpy pandas scipy scikit-learn
+   [ 28] # %pip -q install numpy pandas scipy scikit-learn
+   [ 30] # %pip -q install numpy pandas matplotlib scipy
+   [ 31] import time
+   [ 33] # ============================================================
+   [ 35] # ============================================================
+   [ 37] from pathlib import Path
+   [ 40] # %pip -q install numpy pandas scipy matplotlib
+   [ 42] CX_CASES = []
+   [ 43] from google.colab import sheets
+   [ 45] @torch.inference_mode()
+   [ 47] CX_PAIRED_RECORDS = []
+   [ 49] from pathlib import Path
+   [ 51] import torch
+   [ 52] # %pip -q install numpy pandas matplotlib scipy scikit-learn
+   [ 54] def ab_load_scene(path):
+   [ 56] @torch.inference_mode()
+   [ 58] AB_HISTORY = []
+   [ 60] AB_METRICS_TABLE = pd.DataFrame(AB_METRICS)
+   [ 62] # ОДНА ЯЧЕЙКА COLAB.
+   [ 64] # ОДНА ЯЧЕЙКА COLAB.
+   [ 66] # ОДНА ЯЧЕЙКА COLAB.
+   [ 68] # ЗАПУСТИТЬ ОДНОЙ ЯЧЕЙКОЙ В ТОМ ЖЕ COLAB ПОСЛЕ ОШИБКИ.
+   [ 69] # ОДНА ЯЧЕЙКА COLAB.
+   [ 70] # ОДНА САМОСТОЯТЕЛЬНАЯ ЯЧЕЙКА COLAB
+   [ 71] # ОДНА САМОСТОЯТЕЛЬНАЯ ЯЧЕЙКА COLAB
+   [ 72] # ОДНА САМОСТОЯТЕЛЬНАЯ ЯЧЕЙКА COLAB
+   [ 73] # ОДНА ЯЧЕЙКА COLAB
+   [ 74] # ОДНА САМОСТОЯТЕЛЬНАЯ ЯЧЕЙКА COLAB
+Папки прогонов в коде: 20261107_105723
+
+======================================================================
+Risunok_5_sravnenie_DBSCAN_Colab.ipynb
+======================================================================
+Итоговые ячейки: [1, 2, 8, 12]
+Вошло ячеек: 4 из 16 | строк: 2161 | синтаксис: ошибок нет
+Нужные ячейки: [1, 2, 8, 12]
+Строки по ячейкам: 1:684, 2:482, 8:278, 12:706
+Пропущено: 12
+   [  3] from pathlib import Path
+   [  4] from pathlib import Path
+   [  5] import ast
+   [  6] import json
+   [  7] from pathlib import Path
+   [  9] from pathlib import Path
+   [ 10] from pathlib import Path
+   [ 11] from pathlib import Path
+   [ 13] from pathlib import Path
+   [ 14] import json
+   [ 15] from pathlib import Path
+   [ 16] from pathlib import Path
+Папки прогонов в коде: 20261107_103340
+
+======================================================================
+3D_Image.ipynb
+======================================================================
+Итоговые ячейки: [0, 2]
+Вошло ячеек: 2 из 11 | строк: 1196 | синтаксис: ошибок нет
+Нужные ячейки: [0, 2]
+Строки по ячейкам: 0:549, 2:642
+Пропущено: 9
+   [  1] from pathlib import Path
+   [  3] from pathlib import Path
+   [  4] from pathlib import Path
+   [  5] from IPython.display import display, HTML
+   [  6] from IPython.display import display, HTML
+   [  7] from pathlib import Path
+   [  8] from pathlib import Path
+   [  9] from pathlib import Path
+   [ 10] from pathlib import Path
+Папки прогонов в коде: 20261107_103340
+
+======================================================================
+Untitled1.ipynb
+======================================================================
+Итоговые ячейки: [5]
+Вошло ячеек: 1 из 43 | строк: 146 | синтаксис: ошибок нет
+Нужные ячейки: [5]
+Строки по ячейкам: 5:144
+Пропущено: 42
+   [  0] from pathlib import Path
+   [  1] import os
+   [  2] from pathlib import Path
+   [  3] for name, path in (("контрольная", CONTROL_FILE), ("отложенная", HELDOUT_FILE)):
+   [  4] import numpy as np
+   [  6] import numpy as np
+   [  7] # === Сборка приложения Б: код, использованный в дипломе ===
+   [  8] INCLUDE = {
+   [  9] # === Сборка приложения Б: код, использованный в дипломе ===
+   [ 10] import ast, re, os
+   [ 11] # === Сборка приложения Б: код, использованный в дипломе ===
+   [ 12] import os, json, re
+   [ 13] import os, json, re, datetime
+   [ 14] import os, json, re
+   [ 15] # === Сборка приложения Б: функции по именам + целые ячейки + параметры ===
+   [ 16] rows = []
+   [ 17] SHORT = {
+   [ 18] PARAMS = [
+   [ 19] keep |= {n for n in ['ds_voxelize', 'inside_roi', 'read_goose'] if n in size}
+   [ 20] # === Сбор приложений в txt и выкладка в Puma/1___ ===
+   [ 21] import os, shutil
+   [ 22] import os, re, ast, json, symtable, builtins, datetime
+   [ 23] ROOTS = {
+   [ 24] ROOTS = {
+   [ 25] RESULT_FILES = [
+   [ 26] # === Чистые ноутбуки: только итоговые ветки (срез зависимостей по именам и файлам) ===
+   [ 27] print('Где определён ContainerCenterModel:')
+   [ 28] print('Поиск ContainerCenterModel по всем ноутбукам и .py на Диске:')
+   [ 29] # === Project_Lidar: чистые ноутбуки (срез зависимостей) + происхождение данных ===
+   [ 30] # === Project_Lidar: чистые ноутбуки (срез зависимостей) + происхождение данных ===
+   [ 31] # === Проверка чистого проекта Project_Lidar: параметры диплома и связь ячеек 5 и 7 ===
+   [ 32] # === Project_Lidar: чистые ноутбуки (срез зависимостей) + происхождение данных ===
+   [ 33] # === Project_Lidar: чистые ноутбуки (срез зависимостей) + происхождение данных ===
+   [ 34] import os, re, ast, importlib.util
+   [ 35] import os, re
+   [ 36] import os, re, json
+   [ 37] import os, re, datetime
+   [ 38] import os, json
+   [ 39] import os, datetime, numpy as np
+   [ 40] import os, numpy as np
+   [ 41] import os, re, ast, sys, datetime, importlib.util
+   [ 42] # === Project_Lidar: чистые ноутбуки (срез зависимостей) + происхождение данных ===
+Папки прогонов в коде: 20261107_103340, 20261107_105723

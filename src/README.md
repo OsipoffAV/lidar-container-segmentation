@@ -1,0 +1,1 @@
+Файлы `model_definition_*.py` содержат только класс `ContainerCenterModel`, без импортов. Ноутбуки исполняют его через `exec` после импорта `PointTransformerV3` из клона https://github.com/Pointcept/PointTransformerV3 (коммит 4e277e6802eb3a6299fd71f707394d918b96f5fc).
