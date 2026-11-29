@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.ply
+*.html
+*.pkl
+*.zip
